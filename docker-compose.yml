@@ -1,0 +1,38 @@
+version: "3.9"
+
+services:
+  conversational:
+    build: ./agents/conversational_agent
+    ports:
+      - "8001:8001"
+
+  diagnostic:
+    build: ./agents/diagnostic_agent
+    ports:
+      - "8002:8002"
+
+  treatment:
+    build: ./agents/treatment_agent
+    ports:
+      - "8003:8003"
+
+  paa:
+    build: ./agents/paa_agent
+    ports:
+      - "8004:8004"
+
+  orchestrator:
+    build: ./orchestrator
+    ports:
+      - "8000:8000"
+    depends_on:
+      - conversational
+      - diagnostic
+      - treatment
+
+  ui:
+    build: ./ui
+    ports:
+      - "8501:8501"
+    depends_on:
+      - orchestrator    

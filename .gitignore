@@ -1,0 +1,89 @@
+# ----------------------------------------------------------------------
+# 1. Byte-compiled / object files
+# ----------------------------------------------------------------------
+*.pyc
+__pycache__/
+*.so
+*.dll
+
+# ----------------------------------------------------------------------
+# 2. Virtual Environment
+# ----------------------------------------------------------------------
+# Python Virtual Environments (venv, conda, poetry, pipenv)
+venv/
+agenticenv/
+.venv/
+env/
+.env/
+
+# Conda environment
+.conda/
+.direnv/
+
+# Pipenv environments
+.pipenv/
+
+# ----------------------------------------------------------------------
+# 3. Build Artifacts / Temporary Files
+# ----------------------------------------------------------------------
+# Distribution and packaging
+dist/
+build/
+*.egg-info/
+.coverage
+
+# PyInstaller / Nuitka (packaging tools)
+*.spec
+_build/
+
+# IDE/Editor Backup Files
+*~
+# Logs and other output
+*.log
+*.tmp
+temp/
+
+# ----------------------------------------------------------------------
+# 4. Operating System and Tool Specific Files
+# ----------------------------------------------------------------------
+# Windows
+Thumbs.db
+ehthumbs.db
+
+# macOS
+.DS_Store
+
+# Linux
+.swp
+
+# ----------------------------------------------------------------------
+# 5. Machine Learning / Data Science / Jupyter
+# ----------------------------------------------------------------------
+# Jupyter Notebook Checkpoints
+.ipynb_checkpoints/
+
+# Trained Models and Data (Crucial for your project!)
+# These files are often too large and should not be tracked by Git.
+# They should be managed by DVC or stored in cloud storage.
+*.pkl
+*.joblib
+*.h5
+*.hd5
+*.pth
+*.pt
+
+# Data directories (raw, processed, or generated)
+data/
+datasets/
+models/
+output/
+
+# ----------------------------------------------------------------------
+# 6. Environment Variables and Secrets (Crucial for Azure Deployment)
+# ----------------------------------------------------------------------
+# Secrets and configuration files
+.env
+.agenticenv
+.flaskenv
+instance/
+config.yaml.local
